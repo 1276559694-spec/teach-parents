@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+_grid/
+_preview*.jpg
+tutorials/
+.venv/
+venv/
+agent-logs/
+docs/douyin-script.md
